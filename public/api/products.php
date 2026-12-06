@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 /**
  * ITCS333 A5 — products CRUD API per README contract.
- * Uses db() from  src/db.php and PREPARED STATEMENTS for all queries.
+ * Uses  db() from  src/db.php and PREPARED STATEMENTS for all queries.
  */
 
 header('Content-Type: application/json; charset=utf-8');
